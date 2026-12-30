@@ -7,7 +7,7 @@ Interesuje mnie <b>uczenie maszynowe i AI</b>, a szczególnie ich zastosowanie w
 ### Technologie i Narzędzia
 - <b>Języki programowania:</b> Python, SQL, R, C++ 
 - <b>Narzędzia:</b> GitHub, Linux, Jupyter Notebook
-- <b>Aktualnie uczę się:</b> Azure, PyCharm
+- <b>Aktualnie uczę się:</b> PyCharm
 
 <!--
 **zuzannalachowska/zuzannalachowska** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
